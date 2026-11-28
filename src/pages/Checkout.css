@@ -1,0 +1,95 @@
+.panel-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.panel-title a {
+  font-size: 10px;
+  color: #9b674b;
+}
+
+.address-options {
+  display: grid;
+  gap: 10px;
+}
+
+.address-option {
+  display: flex;
+  gap: 12px;
+  padding: 15px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.address-option input {
+  accent-color: var(--green);
+}
+
+.address-option span b,
+.address-option span small {
+  display: block;
+}
+
+.address-option span b {
+  font-size: 12px;
+}
+
+.address-option span small {
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+.payment-box {
+  margin-top: 30px;
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+}
+
+.payment-box > b {
+  font-size: 13px;
+}
+
+.payment-box > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+  background: white;
+  padding: 14px;
+}
+
+.cod-icon {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  background: #e8eee6;
+  color: var(--green);
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.payment-box strong,
+.payment-box small {
+  display: block;
+}
+
+.payment-box strong {
+  font-size: 11px;
+}
+
+.payment-box small {
+  font-size: 10px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+
+.selected-label {
+  margin-left: auto;
+  font-size: 9px;
+  color: #54825c;
+}

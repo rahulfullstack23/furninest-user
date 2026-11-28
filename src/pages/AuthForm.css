@@ -1,0 +1,42 @@
+.auth-page {
+  background: #f7f6f2;
+  padding: 65px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+  background: white;
+  padding: 38px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  box-shadow: 0 12px 35px #26372d0b;
+}
+
+.auth-card h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 34px;
+  margin: 0 0 5px;
+}
+
+.auth-switch {
+  text-align: center;
+  font-size: 11px;
+  margin: 20px 0 0;
+}
+
+.auth-switch a {
+  color: #9b674b;
+  font-weight: 700;
+}
+
+@media (max-width: 767px) {
+.auth-page {
+    padding: 35px 15px;
+  }
+.auth-card {
+    padding: 27px 22px;
+  }
+}

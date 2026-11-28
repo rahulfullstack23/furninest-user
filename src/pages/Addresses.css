@@ -1,0 +1,47 @@
+.address-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.address-form h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.saved-addresses {
+  padding: 10px;
+}
+
+.saved-address {
+  padding: 17px;
+  border: 1px solid var(--line);
+  margin-bottom: 12px;
+  border-radius: 4px;
+}
+
+.saved-address > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.saved-address p {
+  font-size: 11px;
+  color: #647067;
+  line-height: 1.7;
+  margin: 10px 0 4px;
+}
+
+.saved-address small {
+  font-size: 10px;
+  color: var(--muted);
+}

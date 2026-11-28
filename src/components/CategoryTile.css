@@ -1,0 +1,28 @@
+.category-tile {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.category-tile img,
+.category-placeholder {
+  width: 100%;
+  aspect-ratio: 1/1.12;
+  object-fit: cover;
+  border-radius: 4px;
+  background: #edf0eb;
+  margin-bottom: 12px;
+  transition: transform 0.25s;
+}
+
+.category-tile:hover img {
+  transform: translateY(-4px);
+}
+
+.category-placeholder {
+  display: grid;
+  place-items: center;
+  color: #718075;
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+}
